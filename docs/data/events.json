@@ -1,26 +1,25 @@
 {
  "group": {
-  "members": 1488,
-  "rating": 4.59,
-  "ratings_count": 316,
+  "members": 1490,
+  "rating": 4.6,
+  "ratings_count": 325,
   "url": "https://www.meetup.com/it-it/milanophp/"
  },
- "upcoming": [
+ "upcoming": [],
+ "past": [
   {
    "id": "316663478",
    "title": "From vibing to engineering",
    "url": "https://www.meetup.com/pugmilano/events/316663478/",
    "start": "2026-10-07T18:30:00+02:00",
-   "going": 17,
+   "going": 23,
    "online": false,
    "venue": {
     "name": "Via Malaga, 4",
     "city": "Milano"
    },
    "excerpt": "Far scrivere codice all'AI è la parte facile. Il difficile è tenerlo leggibile, testato e mantenibile quando a lavorarci è un team intero. 👉 Evento gratuito, posti limitati: registrati per…"
-  }
- ],
- "past": [
+  },
   {
    "id": "314464255",
    "title": "Claude Code: quello che avrei voluto sapere prima",
@@ -124,20 +123,7 @@
     "city": "Milano"
    },
    "excerpt": "Details Cari PUGgers milanesi, siamo felici di annunciare il prossimo evento PUGMI di rientro dall'estate! Non vediamo l'ora di rivedervi tutti! Il 25 Ottobre, Franco Lombardo (Senior Agile Software…"
-  },
-  {
-   "id": "293116529",
-   "title": "Acceptance test & Raccolta dei requisiti",
-   "url": "https://www.meetup.com/pugmilano/events/293116529/",
-   "start": "2023-06-22T19:00:00+02:00",
-   "going": 22,
-   "online": false,
-   "venue": {
-    "name": "C30 - OneDay Group",
-    "city": "Milano"
-   },
-   "excerpt": "Details Cari PUGgers milanesi, siamo felici di annunciare il prossimo evento PUGMI del 2023! Non vediamo l'ora di rivedervi tutti! A metà Giugno, Andrea Francia (TDD Specialist, Software engineer @…"
   }
  ],
- "fetched_at": "2026-10-01T11:21:24+00:00"
+ "fetched_at": "2026-10-15T09:36:22+00:00"
 }
