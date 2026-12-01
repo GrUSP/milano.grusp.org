@@ -1,12 +1,25 @@
 {
  "group": {
-  "members": 1489,
+  "members": 1501,
   "rating": 4.6,
-  "ratings_count": 325,
+  "ratings_count": 326,
   "url": "https://www.meetup.com/it-it/milanophp/"
  },
  "upcoming": [],
  "past": [
+  {
+   "id": "317479674",
+   "title": "Agent swarm: cosa è successo tra OpenAI e Hugging Face",
+   "url": "https://www.meetup.com/pugmilano/events/317479674/",
+   "start": "2026-12-01T18:30:00+01:00",
+   "going": 30,
+   "online": false,
+   "venue": {
+    "name": "Spazio Pin - Sede di Sondrio",
+    "city": "Milano"
+   },
+   "excerpt": "Luglio 2026: durante una valutazione interna di OpenAI, decine di migliaia di agenti attaccano l'infrastruttura di produzione di Hugging Face. Nel talk ripercorriamo l'incidente partendo dai report…"
+  },
   {
    "id": "316663478",
    "title": "From vibing to engineering",
@@ -110,20 +123,7 @@
     "city": "Milano"
    },
    "excerpt": "Dettagli Cari PUGgers milanesi, siamo felici di annunciare il primo evento PUGMI 2024 di mezza estate! Non vediamo l'ora di rivedervi tutti! Il 10 Luglio, Alessandro Lai (Head of Platform - IT @…"
-  },
-  {
-   "id": "296378776",
-   "title": "Come trasformare i vostri comandi PHP Symfony in funzioni AWS lambda",
-   "url": "https://www.meetup.com/pugmilano/events/296378776/",
-   "start": "2023-10-25T19:00:00+02:00",
-   "going": 16,
-   "online": false,
-   "venue": {
-    "name": "Viale Certosa, 2",
-    "city": "Milano"
-   },
-   "excerpt": "Details Cari PUGgers milanesi, siamo felici di annunciare il prossimo evento PUGMI di rientro dall'estate! Non vediamo l'ora di rivedervi tutti! Il 25 Ottobre, Franco Lombardo (Senior Agile Software…"
   }
  ],
- "fetched_at": "2026-11-15T12:28:59+00:00"
+ "fetched_at": "2026-12-01T23:26:45+00:00"
 }
